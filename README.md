@@ -1,1 +1,0 @@
-# sona-livetest-button.js
